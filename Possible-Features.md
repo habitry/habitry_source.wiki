@@ -1,6 +1,13 @@
 # Features Plan
 ## v2.0
 - Pages
+ - Forked to create new site using Jekyll and github pages
+ - installed template
+ - create collections for:
+  - habits
+   - habit_lessons
+  - skills
+   - microskills
 - Sitemap
 - Inline Comments
 - New Page (github)
