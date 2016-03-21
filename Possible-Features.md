@@ -18,6 +18,7 @@
 - "How can I help" Team pages
 - Persistent Discussion (slack, github wiki)
 - Weekly chats (slack)
+- Recipes for solving common motivation problems
 
 ## v2.2
 - "How can I help" Team Handbooks
