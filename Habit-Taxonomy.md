@@ -14,7 +14,7 @@ This would be for implementation on Habitry Source 2.0 and replace "global" and 
 Habit tags would be keywords by interest used for habit discovery. With tags, the more is the merrier. A habit like, "eat a vegetable" could have tags like, "Health" "fitness" "nutrition" "adult" "Precision Nutrition" "Dan John" "paleo" "atkins" "diet" "weight loss" "fat loss" "lean" "snatched"
 
 #### Skills
-Skills are what habits supposed to be building. They might also be thought of as "desired behaviors." A habit should be tied to at least one skill, but can be tied to more. The habit of "asking open-ended questions" would apply to both the skills of "motivational interviewing" and "team management." It should be noted that skills can also be grouped together into "skill sets" but these would have a flat taxonomy. For example, Team Management can have all the skills of "Motivational Interviewing" and "Delegating." Here are some sample "skills":
+Skills are what habits are supposed to be building. They might also be thought of as "desired behaviors." A habit should be tied to at least one skill, but can be tied to more. The habit of "asking open-ended questions" would apply to both the skills of "motivational interviewing" and "team management." It should be noted that skills can also be grouped together into "skill sets" but these would have a flat taxonomy. For example, Team Management can have all the skills of "Motivational Interviewing" and "Delegating." Here are some sample "skills":
 - Cleaning
 - Mindfullness
 - Eating
